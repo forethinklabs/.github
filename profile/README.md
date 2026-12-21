@@ -2,7 +2,7 @@
 
 **Intelligence that compounds.**
 
-Forethink Labs is an applied AI lab bringing **portfolio analytics**, **institutional memory**, and **adversarial verification** to autonomous research and software engineering.
+Forethink is an applied AI lab bringing **portfolio analytics**, **institutional memory**, and **adversarial verification** to autonomous research and software engineering.
 
 Led by [Adam Benenson](https://adambenenson.com/) ([@abenenson](https://github.com/abenenson))—formerly a multi-strategy PM at Diamondback Capital and head of product, engineering, and data for Novus Partners’ institutional analytics platform. Forethink rests on the same premise: **everything underneath is data**—turning ephemeral agent runs into a structured institutional record, so you can measure what works and compound what survives.
 
